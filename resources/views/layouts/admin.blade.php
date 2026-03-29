@@ -7,6 +7,14 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-100 flex flex-col min-h-screen">
+    
     @include('components.header')
+
+    <div class="flex flex-1">
+        @include('components.sidebar')
+        <main class="flex-1 p-6">
+            @yield('content')
+        </main>
+    </div>
 </body>
 </html>
