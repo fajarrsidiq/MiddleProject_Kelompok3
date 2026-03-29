@@ -6,4 +6,5 @@
             <button class="text-gray-600 hover:text-gray-800">Keluar</button>
         </div>
     </div>
+    <div class="h-1 bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800"></div>
 </header>
