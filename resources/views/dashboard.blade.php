@@ -3,44 +3,30 @@
 @section('title', 'Beranda')
 
 @section('content')
-<div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl shadow-md p-6">
-    
-    <div class="mb-6">
-        <h2 class="text-3xl font-bold text-gray-800 tracking-tight">
-            Dashboard Admin
-        </h2>
-        <p class="text-gray-500 mt-1">
-            Ringkasan performa sistem hari ini 🚀
-        </p>
-    </div>
+<div class="bg-gray-50 rounded-xl shadow-sm p-6">
+    <h2 class="text-2xl font-semibold text-gray-800 mb-2">Selamat Datang di Panel Admin</h2>
+    <p class="text-gray-500 mb-6">Halo Administrator! Berikut ringkasan data hari ini.</p>
     
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-        <!-- Users -->
-        <div class="relative bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition duration-300 border">
-            <div class="absolute top-4 right-4 text-blue-400 text-xl">👤</div>
-            <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Pengguna</h3>
-            <p class="text-3xl font-bold text-gray-800 mt-2">1.234</p>
-            <p class="text-sm text-green-500 mt-1">▲ +12% meningkat</p>
+        
+        <div class="bg-blue-50 p-5 rounded-xl border border-blue-100">
+            <h3 class="font-medium text-blue-700">Total Pengguna</h3>
+            <p class="text-2xl font-semibold text-blue-600">1.234</p>
+            <p class="text-sm text-blue-400">+12% dari bulan lalu</p>
         </div>
 
-        <!-- Products -->
-        <div class="relative bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition duration-300 border">
-            <div class="absolute top-4 right-4 text-green-400 text-xl">📦</div>
-            <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Produk</h3>
-            <p class="text-3xl font-bold text-gray-800 mt-2">567</p>
-            <p class="text-sm text-green-500 mt-1">▲ +5 produk baru</p>
+        <div class="bg-green-50 p-5 rounded-xl border border-green-100">
+            <h3 class="font-medium text-green-700">Total Produk</h3>
+            <p class="text-2xl font-semibold text-green-600">567</p>
+            <p class="text-sm text-green-400">+5 produk baru</p>
         </div>
 
-        <!-- Revenue -->
-        <div class="relative bg-white p-5 rounded-2xl shadow-sm hover:shadow-md transition duration-300 border">
-            <div class="absolute top-4 right-4 text-amber-400 text-xl">💰</div>
-            <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Pendapatan</h3>
-            <p class="text-3xl font-bold text-gray-800 mt-2">Rp 12.345.000</p>
-            <p class="text-sm text-green-500 mt-1">▲ +23% pertumbuhan</p>
+        <div class="bg-amber-50 p-5 rounded-xl border border-amber-100">
+            <h3 class="font-medium text-amber-700">Pendapatan</h3>
+            <p class="text-2xl font-semibold text-amber-600">Rp 12.345.000</p>
+            <p class="text-sm text-amber-400">+23% pertumbuhan</p>
         </div>
 
     </div>
-
 </div>
 @endsection
