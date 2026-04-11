@@ -5,7 +5,7 @@
 @section('content')
 <div class="bg-gray-50 rounded-xl shadow-sm p-6">
     <h2 class="text-2xl font-semibold text-gray-800 mb-2">Selamat Datang di Panel Admin</h2>
-    <p class="text-gray-500 mb-6">Halo Administrator! Berikut ringkasan data hari ini.</p>
+    <p class="text-gray-500 mb-6">Halo Administrator!! Berikut ringkasan data hari ini.</p>
     
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         
